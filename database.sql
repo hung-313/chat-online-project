@@ -1,0 +1,18 @@
+CREATE DATABASE chatapp;
+GO
+
+USE chatapp;
+GO
+
+CREATE TABLE users(
+id INT IDENTITY(1,1) PRIMARY KEY,
+username NVARCHAR(50),
+password NVARCHAR(50)
+);
+
+CREATE TABLE messages(
+id INT IDENTITY(1,1) PRIMARY KEY,
+username NVARCHAR(50),
+message NVARCHAR(MAX),
+created_at DATETIME DEFAULT GETDATE()
+);
